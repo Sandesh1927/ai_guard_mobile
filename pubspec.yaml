@@ -1,0 +1,32 @@
+name: ai_guard_mobile
+description: AI Guard mobile app for image, video & SMS scam detection
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # 🔗 API calls
+  http: ^1.2.0
+
+  # 🖼️ Image picker
+  image_picker: ^1.0.7
+
+  # 🎥 Video picker
+  file_picker: ^8.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
